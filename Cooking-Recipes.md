@@ -65,12 +65,12 @@ Here is a visual representation showing the groups by setting `in group "custom_
 ### Setting some recipes:
 ```vb
 on skript load:
-	set {_c1} to iron ingot named "&6Warm Ingot"
-	set {_c2} to iron ingot named "&cHot Ingot"
-	set {_c3} to iron ingot named "&7Smeltering Ingot"
+    set {_c1} to iron ingot named "&6Warm Ingot"
+    set {_c2} to iron ingot named "&cHot Ingot"
+    set {_c3} to iron ingot named "&7Smeltering Ingot"
 
-	register new furnace recipe for {_c1} using iron ingot with id "warm_ingot" in group "hot_ingots"
-	register new furnace recipe for {_c2} using {_c1} with id "hot_ingot" in group "hot_ingots"
-	register new furnace recipe for {_c3} using {_c2} with id "smeltering_ingot" in group "hot_ingots"
+    register new furnace recipe for {_c1} using iron ingot with id "warm_ingot" in group "hot_ingots"
+    register new furnace recipe for {_c2} using {_c1} with id "hot_ingot" in group "hot_ingots"
+    register new furnace recipe for {_c3} using {_c2} with id "smeltering_ingot" in group "hot_ingots"
 ```
 As you can see in these examples I created 3 new items. Then I created recipes for all the items. Also to mention I used the 1st item as an ingredient in my 2nd item, and the 2nd item as an ingredient in my 3rd item. Fun hey?!
