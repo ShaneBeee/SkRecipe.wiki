@@ -44,15 +44,15 @@ Once we created recipes, we now need to unlock them for players. We can do this 
 # These recipes will be unlocked when the player joins the server
 # If the recipe is already unlocked these will be ignored
 on join:
-	unlock recipe "cutting_oak" for player
-	unlock recipe "cutting_birch" for player
-	unlock recipe "cutting_spruce" for player
-	unlock recipe "cutting_jungle" for player
+    unlock recipe "cutting_oak" for player
+    unlock recipe "cutting_birch" for player
+    unlock recipe "cutting_spruce" for player
+    unlock recipe "cutting_jungle" for player
 
 # In this example a recipe will unlock for the player when they pick up certain items
 on player pickup:
-	if event-item is a diamond:
-		unlock recipe "strong_sword" for player
-	else if event-item is an emerald:
-		unlock recipe "emerald_sword" for player
+    if event-item is a diamond:
+        unlock recipe "strong_sword" for player
+    else if event-item is an emerald:
+        unlock recipe "emerald_sword" for player
 ```
