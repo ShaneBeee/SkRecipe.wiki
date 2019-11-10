@@ -46,10 +46,10 @@ Minecraft currently does not have a recipe book for stone cutters so adding a gr
 ### Setting some recipes:
 ```vb
 on skript load:
-	register new stone cutting recipe for oak sapling using oak log with id "cutting_oak" in group "cutting_logs"
-	register new stone cutting recipe for birch sapling using oak log with id "cutting_birch" in group "cutting_logs"
-	register new stone cutting recipe for spruce sapling using oak log with id "cutting_spruce" in group "cutting_logs"
-	register new stone cutting recipe for jungle sapling using oak log with id "cutting_jungle" in group "cutting_logs"
+    register new stone cutting recipe for oak sapling using oak log with id "cutting_oak" in group "cutting_logs"
+    register new stone cutting recipe for birch sapling using oak log with id "cutting_birch" in group "cutting_logs"
+    register new stone cutting recipe for spruce sapling using oak log with id "cutting_spruce" in group "cutting_logs"
+    register new stone cutting recipe for jungle sapling using oak log with id "cutting_jungle" in group "cutting_logs"
 ```
 As you can see in these examples I created 4 new recipes. They all use the same ingredient which shows you that an oak log can be cut into many different items.   
 
