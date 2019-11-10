@@ -12,4 +12,4 @@ Due to how recipes changed in 1.13, I will not be adding support for 1.12.2 or l
 
 ## Recipe Handling:
 [**Knowledge Book**]()   
-[**Locking/Unlocking Recipes**]()   
+[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)   
