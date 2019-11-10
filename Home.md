@@ -7,6 +7,7 @@ Due to how recipes changed in 1.13, I will not be adding support for 1.12.2 or l
 
 ## Custom Recipes:
 [**Shaped Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Shaped-Recipe)   
+[**Shapeless Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Shapeless-Recipe)   
 [**Cooking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Cooking-Recipes)   
 [**Stonecutting Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Stonecutting-Recipe)   
 
