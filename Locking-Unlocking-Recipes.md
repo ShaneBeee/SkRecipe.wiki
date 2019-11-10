@@ -56,3 +56,6 @@ on player pickup:
     else if event-item is an emerald:
         unlock recipe "emerald_sword" for player
 ```
+## Visual representation:
+You will see that when a player picks up the diamond, the recipe will be unlocked and they will receive a toast notification letting them know the recipe was unlocked.
+![](https://i.imgur.com/8YqiH1m.png)
