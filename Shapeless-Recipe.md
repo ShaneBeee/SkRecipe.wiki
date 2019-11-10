@@ -43,16 +43,19 @@ When unlocking a recipe via this addon, `SkRecipe:` is not required, this only r
 ```
 Groups are optional. This will group multiple recipes together. When you open up your recipe book, the recipes will be stacked, when you hover over the recipe you will see the item cycling thru the available recipes, when you right click the recipe, it'll show all the available recipes in this group.   
 Here is a visual representation showing the groups by setting `in group "custom_swords"`:
-![](https://i.imgur.com/Z3m4CkU.png)
-![](https://i.imgur.com/1fgDN4W.png)
+![](https://i.imgur.com/lhMJot7.png)
+![](https://i.imgur.com/QqH5imG.png)
 
 ## Let's bring it all together:
 ### Setting some recipes:
 ```vb
 on skript load:
 	register new shapeless recipe for blue concrete using blue concrete powder, blue concrete powder, blue concrete powder and blue concrete powder with id "blue_concrete"
-	set {_i} to furnace named "Faster Furnace"
-	register new shapeless recipe for {_i} using furnace, furnace, furnace, air, air and air with id "faster_furnace"
+	set {_i1} to furnace named "Faster Furnace"
+	set {_i2} to furnace named "Super Fast Furnace"
+	register new shapeless recipe for {_i1} using furnace, furnace, diamond and furnace with id "faster_furnace" in group "furnaces"
+	register new shapeless recipe for {_i2} using furnace, furnace, diamond, diamond and furnace with id "super_fast_furnace" in group "furnaces"
+
 ```
 In the first example I only used 4 items, so this will be craftable in the player grid as well as a crafting table.   
 In the second example I made sure to use more than 4 items, which makes this recipe only craftable in a crafting table. (9 items are not required)
