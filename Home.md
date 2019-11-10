@@ -11,5 +11,5 @@ Due to how recipes changed in 1.13, I will not be adding support for 1.12.2 or l
 [**Stonecutting Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Stonecutting-Recipe)   
 
 ## Recipe Handling:
-[**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)   
-[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)   
+[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes) 
+[**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)     
