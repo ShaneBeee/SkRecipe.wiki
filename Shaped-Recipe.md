@@ -72,12 +72,12 @@ Here is a visual representation showing the groups by setting `in group "custom_
 ### Setting some recipes:
 ```vb
 on skript load:
-	set {_i1} to diamond sword named "&aEmerald Sword"
-	set {_i2} to diamond sword of sharpness 1 named "&aPower Sword"
-	set {_i3} to diamond sword of sharpness 5 named "&bSuper Sharp Sword"
+    set {_i1} to diamond sword named "&aEmerald Sword"
+    set {_i2} to diamond sword of sharpness 1 named "&aPower Sword"
+    set {_i3} to diamond sword of sharpness 5 named "&bSuper Sharp Sword"
 
-	register new shaped recipe for {_i1} using air, emerald, air, air, emerald, air, air, stick and air with id "emerald_sword" in group "custom_swords"
-	register new shaped recipe for {_i2} using air, emerald, air, air, emerald, air, air, {_i1} and air with id "power_sword" in group "custom_swords"
-	register new shaped recipe for {_i3} using air, emerald, air, air, emerald, air, air, {_i2} and air with id "super_sharp_sword" in group "custom_swords"
+    register new shaped recipe for {_i1} using air, emerald, air, air, emerald, air, air, stick and air with id "emerald_sword" in group "custom_swords"
+    register new shaped recipe for {_i2} using air, emerald, air, air, emerald, air, air, {_i1} and air with id "power_sword" in group "custom_swords"
+    register new shaped recipe for {_i3} using air, emerald, air, air, emerald, air, air, {_i2} and air with id "super_sharp_sword" in group "custom_swords"
 ```
 As you can see in these examples I created 3 new items. Then I created recipes for all the items. Also to mention I used the 1st item as an ingredient in my 2nd item, and the 2nd item as an ingredient in my 3rd item. Fun hey?!
