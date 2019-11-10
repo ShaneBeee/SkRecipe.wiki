@@ -50,3 +50,6 @@ command /book:
 I added some lore to the book for funnsies, just so the player knows which recipes are included.
 ### Visual representation:
 ![](https://i.imgur.com/Lko0LoE.png)
+
+When the player right-clicks whilst holding the book it will be removed from their inventory and they will receive a toast message letting them know the recipes were unlocked
+![](https://i.imgur.com/CJYMWgQ.png)
