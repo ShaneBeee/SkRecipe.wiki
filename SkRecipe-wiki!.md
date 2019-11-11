@@ -1,5 +1,3 @@
-# SkRecipe wiki!
-
 Welcome to SkRecipe. This is an addon for [**Skript**](https://github.com/SkriptLang/Skript) which allows you to register custom recipes for your server as well as handle these, along with vanilla Minecraft recipes.   
 This addon is geared towards MC/Spigot/Paper 1.13+   
 Due to how recipes changed in 1.13, I will not be adding support for 1.12.2 or lower.
