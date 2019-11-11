@@ -13,4 +13,9 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 
 ## Recipe Handling:
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)   
-[**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)     
+[**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)  
+
+## Docs
+You can find all the docs on SkriptHub   
+[![SkriptHubViewTheDocs](http://skripthub.net/static/addon/ViewTheDocsButton.png)](http://skripthub.net/docs/?addon=SkRecipe)
+   
