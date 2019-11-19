@@ -13,7 +13,7 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 
 ## Recipe Handling:
 [**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)  
-[**Remove Minecraft Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Remove-Minecraft-Recipe) 
+[**Remove Minecraft Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Remove-Minecraft-Recipe)    
 [**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)  
 
 ## Docs
