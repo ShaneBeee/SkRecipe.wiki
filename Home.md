@@ -12,7 +12,8 @@ You can find this plugin on [**SpigotMC**](https://www.spigotmc.org/resources/sk
 [**Stonecutting Recipe**](https://github.com/ShaneBeee/SkRecipe/wiki/Stonecutting-Recipe)   
 
 ## Recipe Handling:
-[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)   
+[**Locking/Unlocking Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Locking-Unlocking-Recipes)  
+[**Remove Minecraft Recipes**](https://github.com/ShaneBeee/SkRecipe/wiki/Remove-Minecraft-Recipe) 
 [**Knowledge Book**](https://github.com/ShaneBeee/SkRecipe/wiki/Knowledge-Book)  
 
 ## Docs
